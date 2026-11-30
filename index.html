@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore Beautiful Moments</p>
+    </header>
+
+    <!-- Category Filters -->
+    <div class="filters">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('flowers')">Flowers</button>
+        <button onclick="filterImages('ocean')">Ocean</button>
+    </div>
+
+    <!-- Image Gallery -->
+    <div class="gallery">
+
+        <img class="nature"
+        src="https://picsum.photos/seed/nature1/600/400"
+        alt="Nature">
+
+        <img class="nature"
+        src="https://picsum.photos/seed/mountain2/600/400"
+        alt="Mountain">
+
+        <img class="flowers"
+        src="https://picsum.photos/seed/flower3/600/400"
+        alt="Flowers">
+
+        <img class="ocean"
+        src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=600"
+        alt="Ocean">
+
+        <img class="nature"
+        src="https://picsum.photos/seed/forest5/600/400"
+        alt="Forest">
+
+        <img class="nature"
+        src="https://picsum.photos/seed/sky6/600/400"
+        alt="Sky">
+
+        <img class="nature"
+        src="https://picsum.photos/seed/city7/600/400"
+        alt="City">
+
+        <img class="ocean"
+        src="https://picsum.photos/seed/water8/600/400"
+        alt="Water">
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button id="prev">❮</button>
+
+        <img id="lightbox-img" src="" alt="Preview">
+
+        <button id="next">❯</button>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
