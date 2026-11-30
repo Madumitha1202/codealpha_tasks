@@ -2,133 +2,175 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f2fa;
+    background: #151426;
+    color: white;
 }
-
-/* Header */
 
 header {
-    text-align: center;
-    padding: 40px 20px;
-    background: linear-gradient(135deg, #25213a, #7164a8);
+    background: #211e3b;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: #b69cff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
     color: white;
+    text-decoration: none;
 }
 
-header h1 {
-    font-size: 36px;
-    margin-bottom: 12px;
+nav a:hover {
+    color: #b69cff;
 }
 
-header p {
-    font-size: 16px;
-}
-
-/* Filter Buttons */
-
-.filters {
+section {
+    padding: 70px 10%;
     text-align: center;
-    padding: 25px 10px;
 }
 
-.filters button {
-    padding: 12px 24px;
-    margin: 6px;
-    border: none;
-    background: #25213a;
-    color: white;
-    border-radius: 25px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.filters button:hover {
-    background: #7164a8;
-    transform: translateY(-3px);
-}
-
-/* Gallery */
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    padding: 25px 40px;
-}
-
-.gallery img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 15px;
-    cursor: pointer;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
-    transition: transform 0.4s, box-shadow 0.4s;
-}
-
-.gallery img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
-}
-
-/* Lightbox */
-
-.lightbox {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.92);
+.hero {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 20px;
-    z-index: 100;
 }
 
-.lightbox img {
-    max-width: 70%;
-    max-height: 75vh;
-    border-radius: 12px;
-}
-
-.lightbox button {
-    padding: 12px;
-    font-size: 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.close {
-    position: absolute;
-    top: 20px;
-    right: 30px;
-    color: white;
+.hero h1 {
     font-size: 40px;
+}
+
+.hero span {
+    color: #b69cff;
+}
+
+.btn, button {
+    background: #8b70d6;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
     cursor: pointer;
 }
 
-/* Responsive Design */
-
-@media (max-width: 768px) {
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 20px;
-    }
+section h2 {
+    color: #b69cff;
+    margin-bottom: 25px;
 }
 
-@media (max-width: 480px) {
-    .gallery {
-        grid-template-columns: 1fr;
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #292641;
+    padding: 25px;
+    border-radius: 12px;
+    min-width: 140px;
+    flex: 1;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #40365e;
+}
+
+form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+footer {
+    background: #211e3b;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
     }
 
-    header h1 {
-        font-size: 27px;
+    nav ul {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .filters button {
-        padding: 10px 15px;
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+}
+@media screen and (max-width: 768px) {
+    body {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 14px;
     }
 }
